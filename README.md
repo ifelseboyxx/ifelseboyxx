@@ -3,7 +3,7 @@
 <table align="center">
   <tr>
     <td valign="top"><strong>Terminal HUDs</strong></td>
-    <td><a href="https://github.com/ifelseboyxx/claude-hud">Claude</a> · <a href="https://github.com/ifelseboyxx/codex-hud">Codex</a> · <a href="https://github.com/ifelseboyxx/agy-hud">Antigravity</a> · <a href="https://github.com/ifelseboyxx/kimi-hud">Kimi</a> · <a href="https://github.com/ifelseboyxx/codebuddy-hud">CodeBuddy</a></td>
+    <td><a href="https://github.com/ifelseboyxx/claude-hud">Claude</a> · <a href="https://github.com/ifelseboyxx/codex-hud">Codex</a> · <a href="https://github.com/ifelseboyxx/agy-hud">Antigravity</a> · <a href="https://github.com/ifelseboyxx/kimi-hud">Kimi</a> · <a href="https://github.com/ifelseboyxx/codebuddy-hud">CodeBuddy</a> · <a href="https://github.com/ifelseboyxx/trae-hud">TRAE</a></td>
   </tr>
   <tr>
     <td valign="top"><strong>Account switchers</strong></td>
